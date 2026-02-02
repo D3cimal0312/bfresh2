@@ -1,0 +1,320 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* body{
+    /* background-color: aquamarine; */
+body{
+overflow-x: hidden;
+}
+.nav_bar{
+    padding: 0px 60px;
+    height: 120px;
+    /* background-color: #ffffff; */
+
+    position: fixed;
+    z-index: 999999;
+    width: 100%;
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav_bar img.nav_bar_logo{
+    height:65px;   
+    width: 65px;
+}
+
+.nav_burger .material-symbols-outlined{
+    font-size: 32px;
+    cursor: pointer;
+    font-weight:400;
+}
+
+.land_container{
+    background-image: url('bakerfresh2/bgmain.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: red;
+    height: 125vh;
+}
+
+.land_heading{
+    font-size: 300px;
+    font-weight: 900;
+    position: absolute;
+     font-family: "Comfortaa", sans-serif;
+
+}
+.land_header{
+    position: absolute;
+}
+.land_header ,.land_view{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.land_heading1{
+    z-index: 1;
+    color: red;
+    color: #34261b;
+    
+}
+.land_view{
+    position: relative;
+    padding-top: 120px;
+}
+.land_view img{
+    z-index: 2;
+    height: 635px;
+    /* width: 1520px; */
+
+}
+.float_icon .material-symbols-outlined{
+    transition: all 0.3s linear;
+}
+.float_icon .material-symbols-outlined:hover{
+    color: #93622B;
+    cursor: pointer;
+
+}
+.land_foodimgcenter{
+        margin-top: -50px;
+    margin-left: -100px;
+
+    z-index: 2;
+
+
+}
+
+
+.land_foodimgleft , .land_foodimgright{
+   position: absolute;
+   left: -605px;
+   right: auto;
+   margin-top: 50px;
+}
+.land_foodimgright{
+    left: auto;
+    right: -605px;
+}
+.land_heading2{
+    z-index: 3;
+    color: white;
+    -webkit-text-stroke: 3px #3a2b20;
+    color: transparent  ;
+}
+
+.land_main_btn{
+    width: 120px;
+    background-color: transparent;
+    border-radius: 50px;
+    height: 55px;
+border:1px solid #34261b;
+    position: absolute;
+    bottom:-100px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.land_main_btn .material-symbols-outlined{
+    font-size: 32px;
+    color: #34261b;
+    transition: all 0.3s ease;
+
+}
+.land_main_btn:hover{
+    background-color: #34261b;
+}
+
+.land_main_btn:hover .material-symbols-outlined{
+    color: white;
+}
+
+.float_icon{
+    position: fixed;
+    bottom: 55px;
+    right: 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 9999;
+    padding:  18px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 10px;
+    border-radius:32px;
+}
+.blog_heading{
+
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+.blog_para{
+    font-size: 18px;
+    width: 55%;
+    line-height: 2;
+}
+.featured_container{
+       padding: 100px;
+           font-family: "Comfortaa", sans-serif;
+            text-align: center; 
+}
+.featured_header{
+            display: flex;
+        flex-direction: column;
+        align-items: center;
+            text-align: center;
+            margin-bottom: 100px;
+}
+.featured_products{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 50px;
+ 
+}
+
+.image_construct{
+    background-color: #FFF7ED;
+    position: relative;
+    overflow-y: hidden;
+
+}
+.product_card .image_construct img{
+   max-width:310px;
+}
+
+.products_links {
+    position: absolute;
+    /* opacity: 0; */
+width: 100%;
+    /* transform: translateY(25px); */
+    bottom:30px ;
+
+    
+}
+.products_links .material-symbols-outlined{
+    transition: all 0.4s ease-out;
+    opacity: 0;
+
+}
+.b1{
+    transform: translateY(30px);
+}
+.b2{
+    transform: translateY(50px);
+}
+.b3{
+    transform: translateY(70px);
+}
+.b4{
+    transform: translateY(80px);
+}
+.products_links span{
+    background-color: #ffffff;
+    padding: 10px;
+    border: 1px solid rgba(177, 177, 177, 0.622);
+    color: grey;
+
+
+}
+
+.product_card p{
+    margin-top: 20px;
+    font-size: 20px;
+    
+}
+.product_cost{
+ font-family: "Inter", sans-serif;
+ color: #93622B;
+ font-weight: 600;
+}
+
+.product_card:hover .products_links .material-symbols-outlined{
+    opacity: 1;
+    transform: translateY(0px);
+
+}
+.products_links .material-symbols-outlined:hover{
+    background-color: #93622B;
+    color: #ffffff;
+}
+
+.client_cmt{
+    background-image: url('bakerfresh2/flowerbg.jpg');
+    padding: 140px 80px;
+    background-size: cover;
+    text-align: center;
+        font-family:comfortaa, sans-serif;
+}
+.cmt_block{
+    border:16px solid rgb(147, 98, 43);
+    padding: 62px 30px;
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    
+}
+.comment_para{
+    font-size: 24px;
+    margin: auto;
+    line-height:2;
+
+    color: #535353;
+    max-width:70%;
+    font-weight: 600;
+}
+.comment_head{
+    font-size: 50px;
+    margin-bottom: 40px;
+    color: rgb(147, 98, 43);
+    font-weight: bolder;
+}
+.client_card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    gap: 20px;
+    margin-top: 30px;
+}.client_name{
+    margin-bottom: 12px;
+}
+.client_role{
+    color:rgb(170, 170, 170);
+}
+
+.cmt_block .material-symbols-outlined{
+
+    font-size: 48px;
+    color:rgb(170, 170, 170);
+    transition: all 0.3s linear;
+
+}
+
+.cmt_block .material-symbols-outlined:hover{
+    color: rgb(147, 98, 43);
+    cursor: pointer;
+}
+.dotted_control{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.dot_link{
+    width: 8px;
+    height: 8px;
+    background-color: rgb(170, 170, 170);
+    border-radius: 50%;
+    margin: 5px;
+    transition: all 0.15s linear;
+}
+.dot_link:active , .dot_link:hover{
+    transform: scale(1.6);
+    background-color: rgba(179, 114, 41, 0.644);
+    cursor: pointer;
+}
